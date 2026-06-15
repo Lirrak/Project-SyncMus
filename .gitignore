@@ -1,0 +1,56 @@
+# Build and compilation directories
+build/
+bin/
+obj/
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+
+# PlatformIO and Embedded build directories
+.pio/
+.pioenvs/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+
+# Python cache and virtualenvs
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+env/
+venv/
+.ipynb_checkpoints/
+
+# Temporary generated WAVs and binaries
+dataMP3/*.wav
+pc_tool/build/
+pc_tool/temp_test_*.bin
+pc_tool/temp_test_*.txt
+pc_tool/build/database.bin
+pc_tool/build/query_mic.wav
+database.bin
+query_mic.wav
+
+# IDE-specific files
+.vscode/
+.idea/
+*.suo
+*.user
+*.userossc
+*.sln
+*.vcproj
+*.vcxproj
+*.filters
+
+# OS temporary files
+.DS_Store
+Thumbs.db
