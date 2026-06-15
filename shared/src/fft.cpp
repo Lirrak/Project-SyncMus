@@ -4,7 +4,7 @@
 #include <stdexcept>
 
 #ifdef ESP_PLATFORM
-#include "dsps_fft.h"
+#include "dsps_fft2r.h"
 #include "esp_log.h"
 static const char* TAG = "FFTProcessor";
 #endif
@@ -109,7 +109,7 @@ std::vector<float> FFTProcessor::compute_magnitude_db(const std::vector<float>& 
     dsps_fft2r_fc32(esp_dsp_buffer, n_fft);
     
     // 3. Bit reversal
-    dsps_bit_rdr_fc32(esp_dsp_buffer, n_fft);
+    dsps_bit_rev2r_fc32(esp_dsp_buffer, n_fft);
 
     // 4. Extract magnitude and convert to dB
     for (uint32_t k = 0; k <= n_fft / 2; k++) {

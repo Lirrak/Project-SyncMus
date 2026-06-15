@@ -108,7 +108,7 @@ std::vector<Peak> AudioFingerprinter::detect_peaks(const std::vector<float>& mag
                 continue;
             }
             
-            int32_t start_tau = std::max(0, static_cast<int32_t>(t) - 10);
+            int32_t start_tau = std::max<int32_t>(0, static_cast<int32_t>(t) - 10);
             int32_t end_tau = std::min(static_cast<int32_t>(num_frames) - 1, static_cast<int32_t>(t) + 10);
             bool is_local_max = true;
             
